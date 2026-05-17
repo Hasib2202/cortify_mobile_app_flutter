@@ -1,0 +1,52 @@
+name: cortify_mobile_app_flutter
+description: "Cortify — Real-time conversation intelligence, mobile."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP
+  dio: ^5.7.0
+
+  # Auth — web OAuth flow
+  flutter_web_auth_2: ^4.0.1
+  url_launcher: ^6.3.1
+
+  # State
+  provider: ^6.1.2
+
+  # Storage
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.3
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # UI / Animations
+  flutter_animate: ^4.5.0
+  google_fonts: ^6.2.1
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Audio recording
+  record: ^5.1.2
+
+  # Overlay (Android floating bubble)
+  flutter_overlay_window: ^0.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
