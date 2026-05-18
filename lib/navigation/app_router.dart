@@ -17,7 +17,7 @@ class AppRouter {
         final isLogin = state.matchedLocation == '/login';
 
         if (isLoading) return isSplash ? null : '/';
-        if (!isAuth && !isLogin) return '/login';
+        if (!isAuth && !(isSplash || isLogin)) return '/';
         if (isAuth && (isLogin || isSplash)) return '/home';
         return null;
       },

@@ -38,7 +38,7 @@ dependencies:
   permission_handler: ^11.3.1
 
   # Audio recording
-  record: ^5.1.2
+  record: 6.2.0
 
   # Overlay (Android floating bubble)
   flutter_overlay_window: ^0.4.2
