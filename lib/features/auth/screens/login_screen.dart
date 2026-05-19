@@ -372,10 +372,6 @@ class _SocialRow extends StatelessWidget {
               onTap: isLoading ? null : () => onGoogleTap(auth),
               isLoading: isLoading,
             ),
-            const SizedBox(width: 14),
-            const _SocialButton(label: ''),
-            const SizedBox(width: 14),
-            const _SocialButton(label: 'f'),
           ],
         );
       },
